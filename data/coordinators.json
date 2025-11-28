@@ -1,0 +1,18 @@
+[
+  {
+    "id": "coord-001",
+    "username": "placements",
+    "password": "compass123",
+    "name": "Placement Office",
+    "email": "placements@univ.edu",
+    "role": "Head Coordinator"
+  },
+  {
+    "id": "coord-002",
+    "username": "ecelead",
+    "password": "ece2025",
+    "name": "ECE Coordinator",
+    "email": "ece.coord@univ.edu",
+    "role": "Department Coordinator"
+  }
+]

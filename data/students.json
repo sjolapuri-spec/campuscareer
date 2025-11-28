@@ -1,0 +1,3415 @@
+[
+  {
+    "id": "stu-001",
+    "username": "karan41",
+    "usn": "CIS1001",
+    "name": "Karan Chopra",
+    "email": "karan.chopra@univ.edu",
+    "year": 4,
+    "department": "Information Security",
+    "academics": {
+      "cgpa": 8.66,
+      "attendance": 75,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Security Consultant"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr4-readiness-1",
+        "status": "completed",
+        "score": 92,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr4-placement-1",
+        "status": "pending",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Security Consultant",
+      "interests": [
+        "Hackathons"
+      ],
+      "nextAction": "Focus on mock interviews"
+    },
+    "learningLog": [],
+    "readinessScore": 0.86,
+    "selectedRoadmapId": "role-web-development"
+  },
+  {
+    "id": "stu-002",
+    "username": "ira32",
+    "usn": "CME1002",
+    "name": "Ira Kulkarni",
+    "email": "ira.kulkarni@univ.edu",
+    "year": 3,
+    "department": "Mechanical",
+    "academics": {
+      "cgpa": 7.55,
+      "attendance": 80,
+      "backlogs": 1
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Manufacturing Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr3-technical-1",
+        "status": "completed",
+        "score": 81,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "pending",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Manufacturing Engineer",
+      "interests": [
+        "Hackathons"
+      ],
+      "nextAction": "Focus on resume polish"
+    },
+    "learningLog": [],
+    "readinessScore": 0.53,
+    "selectedRoadmapId": "role-web-development"
+  },
+  {
+    "id": "stu-003",
+    "username": "diya13",
+    "usn": "CIT1003",
+    "name": "Diya Jain",
+    "email": "diya.jain@univ.edu",
+    "year": 1,
+    "department": "Information Technology",
+    "academics": {
+      "cgpa": 8.64,
+      "attendance": 88,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Data Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr1-foundation-1",
+        "status": "completed",
+        "score": 70,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Data Engineer",
+      "interests": [
+        "Hackathons",
+        "Clubs"
+      ],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.67,
+    "selectedRoadmapId": "role-cyber"
+  },
+  {
+    "id": "stu-004",
+    "username": "karan44",
+    "usn": "CME1004",
+    "name": "Karan Malhotra",
+    "email": "karan.malhotra@univ.edu",
+    "year": 4,
+    "department": "Mechanical",
+    "academics": {
+      "cgpa": 8.77,
+      "attendance": 78,
+      "backlogs": 1
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Product Analyst"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Advanced"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr4-readiness-1",
+        "status": "completed",
+        "score": 94,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr4-placement-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Product Analyst",
+      "interests": [
+        "Hackathons"
+      ],
+      "nextAction": "Focus on aptitude sprint"
+    },
+    "learningLog": [],
+    "readinessScore": 0.46,
+    "selectedRoadmapId": "role-cyber"
+  },
+  {
+    "id": "stu-005",
+    "username": "tanvi25",
+    "usn": "CCS1005",
+    "name": "Tanvi Naik",
+    "email": "tanvi.naik@univ.edu",
+    "year": 2,
+    "department": "Computer Science",
+    "academics": {
+      "cgpa": 8.6,
+      "attendance": 81,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "AI Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Advanced"
+      },
+      {
+        "name": "Communication",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": 78,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "AI Engineer",
+      "interests": [
+        "Hackathons",
+        "Clubs"
+      ],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.94,
+    "selectedRoadmapId": null
+  },
+  {
+    "id": "stu-006",
+    "username": "karan16",
+    "usn": "CIT1006",
+    "name": "Karan Fernandes",
+    "email": "karan.fernandes@univ.edu",
+    "year": 1,
+    "department": "Information Technology",
+    "academics": {
+      "cgpa": 6.59,
+      "attendance": 80,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Data Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Intermediate"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr1-foundation-1",
+        "status": "completed",
+        "score": 72,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Data Engineer",
+      "interests": [
+        "Hackathons"
+      ],
+      "nextAction": "Focus on mock interviews"
+    },
+    "learningLog": [],
+    "readinessScore": 0.36,
+    "selectedRoadmapId": "role-product"
+  },
+  {
+    "id": "stu-007",
+    "username": "gaurav27",
+    "usn": "CIT1007",
+    "name": "Gaurav Kulkarni",
+    "email": "gaurav.kulkarni@univ.edu",
+    "year": 2,
+    "department": "Information Technology",
+    "academics": {
+      "cgpa": 8.15,
+      "attendance": 80,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Data Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Advanced"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": 80,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Data Engineer",
+      "interests": [],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.53,
+    "selectedRoadmapId": "role-sde"
+  },
+  {
+    "id": "stu-008",
+    "username": "tanvi18",
+    "usn": "CCS1008",
+    "name": "Tanvi Rao",
+    "email": "tanvi.rao@univ.edu",
+    "year": 1,
+    "department": "Computer Science",
+    "academics": {
+      "cgpa": 7.27,
+      "attendance": 96,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "AI Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Advanced"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr1-foundation-1",
+        "status": "completed",
+        "score": 78,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "AI Engineer",
+      "interests": [
+        "Hackathons"
+      ],
+      "nextAction": "Focus on resume polish"
+    },
+    "learningLog": [],
+    "readinessScore": 0.65,
+    "selectedRoadmapId": null
+  },
+  {
+    "id": "stu-009",
+    "username": "vikram49",
+    "usn": "CIS1009",
+    "name": "Vikram Rao",
+    "email": "vikram.rao@univ.edu",
+    "year": 4,
+    "department": "Information Security",
+    "academics": {
+      "cgpa": 6.96,
+      "attendance": 88,
+      "backlogs": 1
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Security Consultant"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Beginner"
+      },
+      {
+        "name": "Communication",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr4-readiness-1",
+        "status": "completed",
+        "score": 89,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr4-placement-1",
+        "status": "pending",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Security Consultant",
+      "interests": [
+        "Hackathons"
+      ],
+      "nextAction": "Focus on aptitude sprint"
+    },
+    "learningLog": [],
+    "readinessScore": 0.55,
+    "selectedRoadmapId": "role-data"
+  },
+  {
+    "id": "stu-010",
+    "username": "gaurav410",
+    "usn": "CEL1010",
+    "name": "Gaurav Sharma",
+    "email": "gaurav.sharma@univ.edu",
+    "year": 4,
+    "department": "Electronics",
+    "academics": {
+      "cgpa": 8.95,
+      "attendance": 84,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Hardware Design Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Advanced"
+      },
+      {
+        "name": "Communication",
+        "level": "Intermediate"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr4-readiness-1",
+        "status": "completed",
+        "score": 76,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr4-placement-1",
+        "status": "pending",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Hardware Design Engineer",
+      "interests": [],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.66,
+    "selectedRoadmapId": "role-cyber"
+  },
+  {
+    "id": "stu-011",
+    "username": "diya211",
+    "usn": "CIS1011",
+    "name": "Diya Deshpande",
+    "email": "diya.deshpande@univ.edu",
+    "year": 2,
+    "department": "Information Security",
+    "academics": {
+      "cgpa": 8.33,
+      "attendance": 89,
+      "backlogs": 1
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Cyber Analyst"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Beginner"
+      },
+      {
+        "name": "Communication",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": 73,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Cyber Analyst",
+      "interests": [],
+      "nextAction": "Focus on mock interviews"
+    },
+    "learningLog": [],
+    "readinessScore": 0.79,
+    "selectedRoadmapId": null
+  },
+  {
+    "id": "stu-012",
+    "username": "Vishal C",
+    "usn": "2BL24ISO60",
+    "name": "Vishal C",
+    "email": "vishalc@gmail.com",
+    "year": 3,
+    "department": "Information Science",
+    "academics": {
+      "cgpa": 7.21,
+      "attendance": 95,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "SDE"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Beginner"
+      },
+      {
+        "name": "Communication",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Java",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr3-technical-1",
+        "status": "completed",
+        "score": 75,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "pending",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "SDE",
+      "interests": [
+        "Hackathons",
+        "Clubs"
+      ],
+      "nextAction": "Learn Java"
+    },
+    "learningLog": [
+      {
+        "id": "log-1764353014156",
+        "topic": "Java",
+        "description": "",
+        "createdAt": "2025-11-28T18:03:34.156Z"
+      }
+    ],
+    "readinessScore": 0.51,
+    "selectedRoadmapId": "role-sde"
+  },
+  {
+    "id": "stu-013",
+    "username": "aditi113",
+    "usn": "CCS1013",
+    "name": "Aditi Joshi",
+    "email": "aditi.joshi@univ.edu",
+    "year": 1,
+    "department": "Computer Science",
+    "academics": {
+      "cgpa": 7.85,
+      "attendance": 89,
+      "backlogs": 1
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "SDE"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Beginner"
+      },
+      {
+        "name": "Communication",
+        "level": "Advanced"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr1-foundation-1",
+        "status": "completed",
+        "score": 84,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "pending",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "SDE",
+      "interests": [],
+      "nextAction": "Focus on resume polish"
+    },
+    "learningLog": [],
+    "readinessScore": 0.47,
+    "selectedRoadmapId": "role-product"
+  },
+  {
+    "id": "stu-014",
+    "username": "rahul114",
+    "usn": "CME1014",
+    "name": "Rahul Malhotra",
+    "email": "rahul.malhotra@univ.edu",
+    "year": 1,
+    "department": "Mechanical",
+    "academics": {
+      "cgpa": 7.25,
+      "attendance": 82,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Product Analyst"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr1-foundation-1",
+        "status": "completed",
+        "score": 91,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Product Analyst",
+      "interests": [
+        "Hackathons"
+      ],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.67,
+    "selectedRoadmapId": "role-cyber"
+  },
+  {
+    "id": "stu-015",
+    "username": "priya415",
+    "usn": "CCS1015",
+    "name": "Priya Iyer",
+    "email": "priya.iyer@univ.edu",
+    "year": 4,
+    "department": "Computer Science",
+    "academics": {
+      "cgpa": 7.16,
+      "attendance": 80,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "AI Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Beginner"
+      },
+      {
+        "name": "Communication",
+        "level": "Intermediate"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr4-readiness-1",
+        "status": "completed",
+        "score": 71,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr4-placement-1",
+        "status": "pending",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "AI Engineer",
+      "interests": [
+        "Hackathons",
+        "Clubs"
+      ],
+      "nextAction": "Focus on resume polish"
+    },
+    "learningLog": [],
+    "readinessScore": 0.42,
+    "selectedRoadmapId": "role-sde"
+  },
+  {
+    "id": "stu-016",
+    "username": "varun216",
+    "usn": "CCS1016",
+    "name": "Varun Iyer",
+    "email": "varun.iyer@univ.edu",
+    "year": 2,
+    "department": "Computer Science",
+    "academics": {
+      "cgpa": 8.85,
+      "attendance": 92,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "AI Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": 72,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "AI Engineer",
+      "interests": [
+        "Hackathons",
+        "Clubs"
+      ],
+      "nextAction": "Focus on aptitude sprint"
+    },
+    "learningLog": [],
+    "readinessScore": 0.41,
+    "selectedRoadmapId": "role-data"
+  },
+  {
+    "id": "stu-017",
+    "username": "dev317",
+    "usn": "CCS1017",
+    "name": "Dev Singh",
+    "email": "dev.singh@univ.edu",
+    "year": 3,
+    "department": "Computer Science",
+    "academics": {
+      "cgpa": 9.21,
+      "attendance": 93,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "AI Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Advanced"
+      },
+      {
+        "name": "Communication",
+        "level": "Advanced"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr3-technical-1",
+        "status": "completed",
+        "score": 88,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "AI Engineer",
+      "interests": [
+        "Hackathons"
+      ],
+      "nextAction": "Focus on mock interviews"
+    },
+    "learningLog": [],
+    "readinessScore": 0.54,
+    "selectedRoadmapId": null
+  },
+  {
+    "id": "stu-018",
+    "username": "vikram218",
+    "usn": "CCS1018",
+    "name": "Vikram Singh",
+    "email": "vikram.singh@univ.edu",
+    "year": 2,
+    "department": "Computer Science",
+    "academics": {
+      "cgpa": 9.48,
+      "attendance": 96,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Product Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Intermediate"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": 75,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Product Engineer",
+      "interests": [
+        "Hackathons",
+        "Clubs"
+      ],
+      "nextAction": "Focus on mock interviews"
+    },
+    "learningLog": [],
+    "readinessScore": 0.46,
+    "selectedRoadmapId": null
+  },
+  {
+    "id": "stu-019",
+    "username": "kabir119",
+    "usn": "CIS1019",
+    "name": "Kabir Kulkarni",
+    "email": "kabir.kulkarni@univ.edu",
+    "year": 1,
+    "department": "Information Security",
+    "academics": {
+      "cgpa": 6.89,
+      "attendance": 78,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Cyber Analyst"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Advanced"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr1-foundation-1",
+        "status": "completed",
+        "score": 92,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Cyber Analyst",
+      "interests": [
+        "Hackathons"
+      ],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.86,
+    "selectedRoadmapId": "role-cyber"
+  },
+  {
+    "id": "stu-020",
+    "username": "diya120",
+    "usn": "CCS1020",
+    "name": "Diya Fernandes",
+    "email": "diya.fernandes@univ.edu",
+    "year": 1,
+    "department": "Computer Science",
+    "academics": {
+      "cgpa": 9.41,
+      "attendance": 85,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "SDE"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Beginner"
+      },
+      {
+        "name": "Communication",
+        "level": "Advanced"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr1-foundation-1",
+        "status": "completed",
+        "score": 87,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "SDE",
+      "interests": [
+        "Hackathons",
+        "Clubs"
+      ],
+      "nextAction": "Focus on aptitude sprint"
+    },
+    "learningLog": [],
+    "readinessScore": 0.63,
+    "selectedRoadmapId": "role-sde"
+  },
+  {
+    "id": "stu-021",
+    "username": "sara321",
+    "usn": "CCS1021",
+    "name": "Sara Ahluwalia",
+    "email": "sara.ahluwalia@univ.edu",
+    "year": 3,
+    "department": "Computer Science",
+    "academics": {
+      "cgpa": 7.12,
+      "attendance": 92,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "SDE"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Advanced"
+      },
+      {
+        "name": "Communication",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr3-technical-1",
+        "status": "completed",
+        "score": 71,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "pending",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "SDE",
+      "interests": [
+        "Hackathons"
+      ],
+      "nextAction": "Focus on aptitude sprint"
+    },
+    "learningLog": [],
+    "readinessScore": 0.64,
+    "selectedRoadmapId": null
+  },
+  {
+    "id": "stu-022",
+    "username": "aditi422",
+    "usn": "CME1022",
+    "name": "Aditi Patel",
+    "email": "aditi.patel@univ.edu",
+    "year": 4,
+    "department": "Mechanical",
+    "academics": {
+      "cgpa": 8.48,
+      "attendance": 81,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Product Analyst"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Intermediate"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr4-readiness-1",
+        "status": "completed",
+        "score": 87,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr4-placement-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Product Analyst",
+      "interests": [],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.51,
+    "selectedRoadmapId": "role-cyber"
+  },
+  {
+    "id": "stu-023",
+    "username": "tanvi323",
+    "usn": "CCS1023",
+    "name": "Tanvi Jain",
+    "email": "tanvi.jain@univ.edu",
+    "year": 3,
+    "department": "Computer Science",
+    "academics": {
+      "cgpa": 7.84,
+      "attendance": 77,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "SDE"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Advanced"
+      },
+      {
+        "name": "Communication",
+        "level": "Intermediate"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr3-technical-1",
+        "status": "completed",
+        "score": 72,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "SDE",
+      "interests": [
+        "Hackathons"
+      ],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.47,
+    "selectedRoadmapId": "role-data"
+  },
+  {
+    "id": "stu-024",
+    "username": "diya124",
+    "usn": "CEL1024",
+    "name": "Diya Shetty",
+    "email": "diya.shetty@univ.edu",
+    "year": 1,
+    "department": "Electronics",
+    "academics": {
+      "cgpa": 7.73,
+      "attendance": 80,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Hardware Design Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Advanced"
+      },
+      {
+        "name": "Communication",
+        "level": "Advanced"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr1-foundation-1",
+        "status": "completed",
+        "score": 79,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Hardware Design Engineer",
+      "interests": [
+        "Hackathons",
+        "Clubs"
+      ],
+      "nextAction": "Focus on resume polish"
+    },
+    "learningLog": [],
+    "readinessScore": 0.42,
+    "selectedRoadmapId": "role-sde"
+  },
+  {
+    "id": "stu-025",
+    "username": "karan225",
+    "usn": "CME1025",
+    "name": "Karan Verma",
+    "email": "karan.verma@univ.edu",
+    "year": 2,
+    "department": "Mechanical",
+    "academics": {
+      "cgpa": 7.78,
+      "attendance": 75,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Product Analyst"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Advanced"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": 79,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "pending",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Product Analyst",
+      "interests": [
+        "Hackathons",
+        "Clubs"
+      ],
+      "nextAction": "Focus on mock interviews"
+    },
+    "learningLog": [],
+    "readinessScore": 0.41,
+    "selectedRoadmapId": "role-product"
+  },
+  {
+    "id": "stu-026",
+    "username": "kabir126",
+    "usn": "CEL1026",
+    "name": "Kabir Iyer",
+    "email": "kabir.iyer@univ.edu",
+    "year": 1,
+    "department": "Electronics",
+    "academics": {
+      "cgpa": 9.4,
+      "attendance": 97,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Embedded Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Intermediate"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr1-foundation-1",
+        "status": "completed",
+        "score": 70,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Embedded Engineer",
+      "interests": [],
+      "nextAction": "Focus on aptitude sprint"
+    },
+    "learningLog": [],
+    "readinessScore": 0.53,
+    "selectedRoadmapId": "role-product"
+  },
+  {
+    "id": "stu-027",
+    "username": "dev427",
+    "usn": "CEL1027",
+    "name": "Dev Fernandes",
+    "email": "dev.fernandes@univ.edu",
+    "year": 4,
+    "department": "Electronics",
+    "academics": {
+      "cgpa": 8.6,
+      "attendance": 75,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Hardware Design Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Beginner"
+      },
+      {
+        "name": "Communication",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr4-readiness-1",
+        "status": "completed",
+        "score": 71,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr4-placement-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Hardware Design Engineer",
+      "interests": [],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.57,
+    "selectedRoadmapId": "role-product"
+  },
+  {
+    "id": "stu-028",
+    "username": "neha228",
+    "usn": "CME1028",
+    "name": "Neha Malhotra",
+    "email": "neha.malhotra@univ.edu",
+    "year": 2,
+    "department": "Mechanical",
+    "academics": {
+      "cgpa": 8.4,
+      "attendance": 94,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Product Analyst"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Intermediate"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": 76,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Product Analyst",
+      "interests": [
+        "Hackathons",
+        "Clubs"
+      ],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.57,
+    "selectedRoadmapId": "role-data"
+  },
+  {
+    "id": "stu-029",
+    "username": "aditi129",
+    "usn": "CCS1029",
+    "name": "Aditi Sharma",
+    "email": "aditi.sharma@univ.edu",
+    "year": 1,
+    "department": "Computer Science",
+    "academics": {
+      "cgpa": 6.87,
+      "attendance": 81,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "SDE"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Advanced"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr1-foundation-1",
+        "status": "completed",
+        "score": 70,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "SDE",
+      "interests": [],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.58,
+    "selectedRoadmapId": "role-sde"
+  },
+  {
+    "id": "stu-030",
+    "username": "tanvi330",
+    "usn": "CEL1030",
+    "name": "Tanvi Menon",
+    "email": "tanvi.menon@univ.edu",
+    "year": 3,
+    "department": "Electronics",
+    "academics": {
+      "cgpa": 7.2,
+      "attendance": 87,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Hardware Design Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Advanced"
+      },
+      {
+        "name": "Communication",
+        "level": "Intermediate"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr3-technical-1",
+        "status": "completed",
+        "score": 88,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Hardware Design Engineer",
+      "interests": [
+        "Hackathons"
+      ],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.4,
+    "selectedRoadmapId": "role-product"
+  },
+  {
+    "id": "stu-031",
+    "username": "dev331",
+    "usn": "CIS1031",
+    "name": "Dev Chopra",
+    "email": "dev.chopra@univ.edu",
+    "year": 3,
+    "department": "Information Security",
+    "academics": {
+      "cgpa": 7.24,
+      "attendance": 91,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Cyber Analyst"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Beginner"
+      },
+      {
+        "name": "Communication",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr3-technical-1",
+        "status": "completed",
+        "score": 92,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Cyber Analyst",
+      "interests": [],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.88,
+    "selectedRoadmapId": null
+  },
+  {
+    "id": "stu-032",
+    "username": "harsh232",
+    "usn": "CIS1032",
+    "name": "Harsh Gupta",
+    "email": "harsh.gupta@univ.edu",
+    "year": 2,
+    "department": "Information Security",
+    "academics": {
+      "cgpa": 8.01,
+      "attendance": 95,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Security Consultant"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Intermediate"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": 72,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Security Consultant",
+      "interests": [],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.46,
+    "selectedRoadmapId": "role-data"
+  },
+  {
+    "id": "stu-033",
+    "username": "sonal233",
+    "usn": "CIT1033",
+    "name": "Sonal Malhotra",
+    "email": "sonal.malhotra@univ.edu",
+    "year": 2,
+    "department": "Information Technology",
+    "academics": {
+      "cgpa": 6.94,
+      "attendance": 82,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Full Stack Developer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Advanced"
+      },
+      {
+        "name": "Communication",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": 85,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Full Stack Developer",
+      "interests": [
+        "Hackathons"
+      ],
+      "nextAction": "Focus on mock interviews"
+    },
+    "learningLog": [],
+    "readinessScore": 0.43,
+    "selectedRoadmapId": "role-product"
+  },
+  {
+    "id": "stu-034",
+    "username": "tanvi234",
+    "usn": "CIS1034",
+    "name": "Tanvi Verma",
+    "email": "tanvi.verma@univ.edu",
+    "year": 2,
+    "department": "Information Security",
+    "academics": {
+      "cgpa": 7.9,
+      "attendance": 79,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Cyber Analyst"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Advanced"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": 71,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Cyber Analyst",
+      "interests": [],
+      "nextAction": "Focus on mock interviews"
+    },
+    "learningLog": [],
+    "readinessScore": 0.68,
+    "selectedRoadmapId": "role-product"
+  },
+  {
+    "id": "stu-035",
+    "username": "siddharth435",
+    "usn": "CIS1035",
+    "name": "Siddharth Iyer",
+    "email": "siddharth.iyer@univ.edu",
+    "year": 4,
+    "department": "Information Security",
+    "academics": {
+      "cgpa": 9.01,
+      "attendance": 90,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Cyber Analyst"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Advanced"
+      },
+      {
+        "name": "Communication",
+        "level": "Intermediate"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr4-readiness-1",
+        "status": "completed",
+        "score": 85,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr4-placement-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Cyber Analyst",
+      "interests": [],
+      "nextAction": "Focus on mock interviews"
+    },
+    "learningLog": [],
+    "readinessScore": 0.76,
+    "selectedRoadmapId": null
+  },
+  {
+    "id": "stu-036",
+    "username": "tanvi236",
+    "usn": "CEL1036",
+    "name": "Tanvi Basu",
+    "email": "tanvi.basu@univ.edu",
+    "year": 2,
+    "department": "Electronics",
+    "academics": {
+      "cgpa": 7.08,
+      "attendance": 92,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Embedded Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": 70,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Embedded Engineer",
+      "interests": [],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.58,
+    "selectedRoadmapId": "role-product"
+  },
+  {
+    "id": "stu-037",
+    "username": "ira137",
+    "usn": "CEL1037",
+    "name": "Ira Rao",
+    "email": "ira.rao@univ.edu",
+    "year": 1,
+    "department": "Electronics",
+    "academics": {
+      "cgpa": 9.35,
+      "attendance": 79,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Embedded Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Advanced"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr1-foundation-1",
+        "status": "completed",
+        "score": 72,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Embedded Engineer",
+      "interests": [
+        "Hackathons",
+        "Clubs"
+      ],
+      "nextAction": "Focus on mock interviews"
+    },
+    "learningLog": [],
+    "readinessScore": 0.43,
+    "selectedRoadmapId": "role-data"
+  },
+  {
+    "id": "stu-038",
+    "username": "diya138",
+    "usn": "CIT1038",
+    "name": "Diya Fernandes",
+    "email": "diya.fernandes@univ.edu",
+    "year": 1,
+    "department": "Information Technology",
+    "academics": {
+      "cgpa": 7.58,
+      "attendance": 80,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Data Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr1-foundation-1",
+        "status": "completed",
+        "score": 78,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Data Engineer",
+      "interests": [
+        "Hackathons",
+        "Clubs"
+      ],
+      "nextAction": "Focus on mock interviews"
+    },
+    "learningLog": [],
+    "readinessScore": 0.44,
+    "selectedRoadmapId": null
+  },
+  {
+    "id": "stu-039",
+    "username": "ira139",
+    "usn": "CIS1039",
+    "name": "Ira Iyer",
+    "email": "ira.iyer@univ.edu",
+    "year": 1,
+    "department": "Information Security",
+    "academics": {
+      "cgpa": 8.66,
+      "attendance": 83,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Cyber Analyst"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Advanced"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr1-foundation-1",
+        "status": "completed",
+        "score": 86,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "pending",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Cyber Analyst",
+      "interests": [
+        "Hackathons"
+      ],
+      "nextAction": "Focus on resume polish"
+    },
+    "learningLog": [],
+    "readinessScore": 0.71,
+    "selectedRoadmapId": "role-product"
+  },
+  {
+    "id": "stu-040",
+    "username": "ira140",
+    "usn": "CCS1040",
+    "name": "Ira Gupta",
+    "email": "ira.gupta@univ.edu",
+    "year": 1,
+    "department": "Computer Science",
+    "academics": {
+      "cgpa": 9.43,
+      "attendance": 85,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Product Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Advanced"
+      },
+      {
+        "name": "Communication",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr1-foundation-1",
+        "status": "completed",
+        "score": 78,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Product Engineer",
+      "interests": [
+        "Hackathons"
+      ],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.63,
+    "selectedRoadmapId": "role-sde"
+  },
+  {
+    "id": "stu-041",
+    "username": "harsh441",
+    "usn": "CIS1041",
+    "name": "Harsh Joshi",
+    "email": "harsh.joshi@univ.edu",
+    "year": 4,
+    "department": "Information Security",
+    "academics": {
+      "cgpa": 8.95,
+      "attendance": 88,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Cyber Analyst"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Advanced"
+      },
+      {
+        "name": "Communication",
+        "level": "Intermediate"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr4-readiness-1",
+        "status": "completed",
+        "score": 83,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr4-placement-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Cyber Analyst",
+      "interests": [],
+      "nextAction": "Focus on resume polish"
+    },
+    "learningLog": [],
+    "readinessScore": 0.56,
+    "selectedRoadmapId": null
+  },
+  {
+    "id": "stu-042",
+    "username": "sara142",
+    "usn": "CIT1042",
+    "name": "Sara Gupta",
+    "email": "sara.gupta@univ.edu",
+    "year": 1,
+    "department": "Information Technology",
+    "academics": {
+      "cgpa": 8.81,
+      "attendance": 88,
+      "backlogs": 1
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Data Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Advanced"
+      },
+      {
+        "name": "Communication",
+        "level": "Advanced"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr1-foundation-1",
+        "status": "completed",
+        "score": 94,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Data Engineer",
+      "interests": [],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.69,
+    "selectedRoadmapId": "role-cyber"
+  },
+  {
+    "id": "stu-043",
+    "username": "sonal243",
+    "usn": "CIS1043",
+    "name": "Sonal Shetty",
+    "email": "sonal.shetty@univ.edu",
+    "year": 2,
+    "department": "Information Security",
+    "academics": {
+      "cgpa": 6.85,
+      "attendance": 97,
+      "backlogs": 1
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Security Consultant"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Beginner"
+      },
+      {
+        "name": "Communication",
+        "level": "Advanced"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": 85,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Security Consultant",
+      "interests": [],
+      "nextAction": "Focus on mock interviews"
+    },
+    "learningLog": [],
+    "readinessScore": 0.49,
+    "selectedRoadmapId": "role-data"
+  },
+  {
+    "id": "stu-044",
+    "username": "sonal444",
+    "usn": "CEL1044",
+    "name": "Sonal Malhotra",
+    "email": "sonal.malhotra@univ.edu",
+    "year": 4,
+    "department": "Electronics",
+    "academics": {
+      "cgpa": 9.26,
+      "attendance": 91,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Embedded Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Beginner"
+      },
+      {
+        "name": "Communication",
+        "level": "Intermediate"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr4-readiness-1",
+        "status": "completed",
+        "score": 85,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr4-placement-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Embedded Engineer",
+      "interests": [],
+      "nextAction": "Focus on aptitude sprint"
+    },
+    "learningLog": [],
+    "readinessScore": 0.91,
+    "selectedRoadmapId": "role-product"
+  },
+  {
+    "id": "stu-045",
+    "username": "rohan445",
+    "usn": "CIS1045",
+    "name": "Rohan Shetty",
+    "email": "rohan.shetty@univ.edu",
+    "year": 4,
+    "department": "Information Security",
+    "academics": {
+      "cgpa": 7.82,
+      "attendance": 85,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Security Consultant"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Advanced"
+      },
+      {
+        "name": "Communication",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr4-readiness-1",
+        "status": "completed",
+        "score": 83,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr4-placement-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Security Consultant",
+      "interests": [
+        "Hackathons",
+        "Clubs"
+      ],
+      "nextAction": "Focus on resume polish"
+    },
+    "learningLog": [],
+    "readinessScore": 0.59,
+    "selectedRoadmapId": null
+  },
+  {
+    "id": "stu-046",
+    "username": "gaurav246",
+    "usn": "CME1046",
+    "name": "Gaurav Basu",
+    "email": "gaurav.basu@univ.edu",
+    "year": 2,
+    "department": "Mechanical",
+    "academics": {
+      "cgpa": 7.02,
+      "attendance": 84,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Product Analyst"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Beginner"
+      },
+      {
+        "name": "Communication",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": 93,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Product Analyst",
+      "interests": [
+        "Hackathons",
+        "Clubs"
+      ],
+      "nextAction": "Focus on aptitude sprint"
+    },
+    "learningLog": [],
+    "readinessScore": 0.61,
+    "selectedRoadmapId": "role-data"
+  },
+  {
+    "id": "stu-047",
+    "username": "aditi247",
+    "usn": "CEL1047",
+    "name": "Aditi Basu",
+    "email": "aditi.basu@univ.edu",
+    "year": 2,
+    "department": "Electronics",
+    "academics": {
+      "cgpa": 8.66,
+      "attendance": 75,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Embedded Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Beginner"
+      },
+      {
+        "name": "Communication",
+        "level": "Beginner"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": 80,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "pending",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Embedded Engineer",
+      "interests": [
+        "Hackathons"
+      ],
+      "nextAction": "Focus on mock interviews"
+    },
+    "learningLog": [],
+    "readinessScore": 0.37,
+    "selectedRoadmapId": null
+  },
+  {
+    "id": "stu-048",
+    "username": "sneha448",
+    "usn": "CME1048",
+    "name": "Sneha Gupta",
+    "email": "sneha.gupta@univ.edu",
+    "year": 4,
+    "department": "Mechanical",
+    "academics": {
+      "cgpa": 7.31,
+      "attendance": 75,
+      "backlogs": 1
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Manufacturing Engineer"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Advanced"
+      },
+      {
+        "name": "Communication",
+        "level": "Intermediate"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr4-readiness-1",
+        "status": "completed",
+        "score": 85,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr4-placement-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Manufacturing Engineer",
+      "interests": [
+        "Hackathons"
+      ],
+      "nextAction": "Focus on aptitude sprint"
+    },
+    "learningLog": [],
+    "readinessScore": 0.53,
+    "selectedRoadmapId": "role-sde"
+  },
+  {
+    "id": "stu-049",
+    "username": "gaurav349",
+    "usn": "CME1049",
+    "name": "Gaurav Naik",
+    "email": "gaurav.naik@univ.edu",
+    "year": 3,
+    "department": "Mechanical",
+    "academics": {
+      "cgpa": 8.62,
+      "attendance": 97,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Product Analyst"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Communication",
+        "level": "Advanced"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr3-technical-1",
+        "status": "completed",
+        "score": 87,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "pending",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Product Analyst",
+      "interests": [
+        "Hackathons"
+      ],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.72,
+    "selectedRoadmapId": "role-sde"
+  },
+  {
+    "id": "stu-050",
+    "username": "rohan250",
+    "usn": "CIS1050",
+    "name": "Rohan Khanna",
+    "email": "rohan.khanna@univ.edu",
+    "year": 2,
+    "department": "Information Security",
+    "academics": {
+      "cgpa": 7.81,
+      "attendance": 97,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [
+        "Problem Solving Basics",
+        "Digital Fluency"
+      ],
+      "technical": [
+        "Python Essentials",
+        "Cyber Analyst"
+      ],
+      "soft": [
+        "Communication",
+        "Team Collaboration"
+      ]
+    },
+    "skillMatrix": [
+      {
+        "name": "Python",
+        "level": "Beginner"
+      },
+      {
+        "name": "Communication",
+        "level": "Intermediate"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": 92,
+        "lastUpdated": "2025-11-10"
+      },
+      {
+        "moduleId": "yr1-soft-1",
+        "status": "in-progress",
+        "score": null,
+        "lastUpdated": null
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "Cyber Analyst",
+      "interests": [],
+      "nextAction": "Focus on project demo"
+    },
+    "learningLog": [],
+    "readinessScore": 0.62,
+    "selectedRoadmapId": null
+  },
+  {
+    "id": "stu-051",
+    "username": "sankalp",
+    "usn": "2",
+    "name": "sankalp j",
+    "email": "sankalp@gmail.com",
+    "year": 2,
+    "department": "ISE",
+    "academics": {
+      "cgpa": 9,
+      "attendance": 0,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [],
+      "technical": [],
+      "soft": []
+    },
+    "skillMatrix": [
+      {
+        "name": "Java",
+        "level": "Advanced",
+        "id": "skill-5bu1zh-1764357801757",
+        "status": "in-progress",
+        "percent": 55,
+        "updatedAt": "2025-11-28T19:23:36.673Z"
+      },
+      {
+        "id": "skill-gztp8j-1764357779561",
+        "name": "python",
+        "status": "in-progress",
+        "percent": 55,
+        "updatedAt": "2025-11-28T19:22:59.561Z"
+      },
+      {
+        "name": "python",
+        "level": "Beginner"
+      },
+      {
+        "name": "Java",
+        "level": "Intermediate"
+      },
+      {
+        "name": "AI",
+        "level": "Beginner"
+      }
+    ],
+    "modulesProgress": [
+      {
+        "moduleId": "yr2-aptitude-1",
+        "status": "completed",
+        "score": null,
+        "lastUpdated": "2025-11-28"
+      }
+    ],
+    "placementPlan": {
+      "targetRole": "",
+      "interests": [],
+      "nextAction": "Learn Cybersecurity"
+    },
+    "learningLog": [
+      {
+        "id": "log-1764356966601",
+        "topic": "html",
+        "description": "",
+        "createdAt": "2025-11-28T19:09:26.601Z"
+      },
+      {
+        "id": "log-1764354292739",
+        "topic": "full stack",
+        "description": "",
+        "createdAt": "2025-11-28T18:24:52.739Z"
+      },
+      {
+        "id": "log-1764354259408",
+        "topic": "Python",
+        "description": "",
+        "createdAt": "2025-11-28T18:24:19.408Z"
+      }
+    ],
+    "readinessScore": 0,
+    "selectedRoadmapId": "role-web-development"
+  },
+  {
+    "id": "stu-052",
+    "username": "Vishal c",
+    "usn": "2BL24IS060",
+    "name": "Vishal c",
+    "email": "vishalc@gmail.com",
+    "year": 2,
+    "department": "Information Technology",
+    "academics": {
+      "cgpa": 9,
+      "attendance": 0,
+      "backlogs": 0
+    },
+    "skills": {
+      "foundation": [],
+      "technical": [],
+      "soft": []
+    },
+    "skillMatrix": [
+      {
+        "name": "python",
+        "level": "Advanced"
+      }
+    ],
+    "modulesProgress": [],
+    "placementPlan": {
+      "targetRole": "Data Scientist",
+      "interests": [],
+      "nextAction": "Learn first  Python and Sql"
+    },
+    "learningLog": [
+      {
+        "id": "log-1764360983151",
+        "topic": "Python",
+        "description": "Compleyted",
+        "createdAt": "2025-11-28T20:16:23.151Z"
+      }
+    ],
+    "readinessScore": 0,
+    "selectedRoadmapId": "role-data"
+  }
+]

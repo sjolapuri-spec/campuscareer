@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CareerCompass – Coordinator Portal</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="/css/portal.css" />
+  </head>
+  <body>
+    <div class="toast-container position-fixed top-0 end-0 p-3" id="toastContainer"></div>
+    <header class="py-3">
+      <div class="container d-flex justify-content-between align-items-center">
+        <a href="/" class="text-decoration-none text-light fw-semibold">← Back to CareerCompass</a>
+        <div class="d-flex align-items-center gap-3">
+          <span id="coordinatorStatus" class="status-badge text-bg-secondary">Not authenticated</span>
+          <button id="coordinatorLogout" class="btn btn-sm btn-outline-light d-none">Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container py-4">
+      <section id="coordinatorLoginSection" class="portal-card mb-4 ">
+        <h2 class="h4 mb-3">Coordinator Login</h2>
+        <p class="text-light-emphasis">Use your username + password to view cohort intelligence.</p>
+        <form id="coordinatorLoginForm" class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label">Username</label>
+            <input name="username" class="form-control" placeholder="placements" required />
+            <div class="form-text">Sample usernames: placements, ecelead</div>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Password</label>
+            <input name="password" type="password" class="form-control" placeholder="••••••" required />
+            <div class="form-text">Sample passwords: compass123, ece2025</div>
+          </div>
+          <br>
+          <div class="col-md-4 d-flex align-items-center">
+            <button type="submit" class="btn btn-primary w-100">Login</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="coordinatorDashboard" class="d-none">
+        <div class="portal-card mb-4">
+          <form id="filterForm" class="row g-3 align-items-end">
+            <div class="col-md-3">
+              <label class="form-label">Year filter</label>
+              <select class="form-select" name="year">
+                <option value="">All years</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+              </select>
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">Department</label>
+              <input class="form-control" name="department" placeholder="Computer Science" />
+            </div>
+            <div class="col-md-3 d-grid">
+              <button class="btn btn-outline-light" type="submit">Apply Filters</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="portal-card h-100" id="coordinatorHighlights"></div>
+          </div>
+          <div class="col-lg-4">
+            <div class="portal-card h-100" id="stageDistribution"></div>
+          </div>
+          <div class="col-lg-4">
+            <div class="portal-card h-100" id="moduleCoverage"></div>
+          </div>
+        </div>
+
+        <div class="row g-4 dashboard-section">
+          <div class="col-lg-6">
+            <div class="portal-card h-100">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="h5 mb-0">Roadmap Builder</h4>
+                <!-- <small class="text-light-emphasis">Create or update learning playbooks.</small> -->
+              </div>
+              <form id="roadmapForm" class="row g-3">
+                <input type="hidden" name="roadmapId" id="roadmapIdField" />
+                <div class="col-12">
+                  <label class="form-label">Select roadmap</label>
+                  <select class="form-select" id="roadmapManageSelect">
+                    <option value="">Create new roadmap</option>
+                  </select>
+                  <div class="form-text">Pick an existing roadmap to edit.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Title</label>
+                  <input class="form-control" name="title" placeholder="Role based roadmap" required />
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Description</label>
+                  <textarea class="form-control" name="description" rows="2" placeholder="Who is this roadmap for?" required></textarea>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Target years</label>
+                  <select class="form-select" id="roadmapYearsSelect" name="targetYears" multiple>
+                    <option value="1">Year 1</option>
+                    <option value="2">Year 2</option>
+                    <option value="3">Year 3</option>
+                    <option value="4">Year 4</option>
+                  </select>
+                  <div class="form-text">Hold Ctrl/Cmd to multi-select.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Core skills (comma separated)</label>
+                  <textarea class="form-control" name="coreSkills" rows="2" placeholder="DSA, System Design"></textarea>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Milestones (comma or newline)</label>
+                  <textarea class="form-control" name="milestones" rows="2" placeholder="Finish mock tests, Publish projects"></textarea>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Recommended modules (IDs or titles)</label>
+                  <textarea class="form-control" name="recommendedModules" rows="2" placeholder="module-sde-01, module-soft-02"></textarea>
+                </div>
+                <div class="col-12 d-flex gap-2">
+                  <button type="submit" class="btn btn-primary">Save roadmap</button>
+                  <button type="button" class="btn btn-outline-light" id="roadmapResetBtn">Reset</button>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="portal-card h-100">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="h5 mb-0">Skill Broadcast</h4>
+                <!-- <small class="text-light-emphasis">Push a shared skill to every student.</small> -->
+              </div>
+              <form id="skillBroadcastForm" class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">Skill name</label>
+                  <input class="form-control" name="name" placeholder="Data Structures" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Level</label>
+                  <select class="form-select" name="level" required>
+                    <option value="Beginner">Beginner</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Notification title (optional)</label>
+                  <input class="form-control" name="notificationTitle" placeholder="New skill focus" />
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Notification message (optional)</label>
+                  <textarea class="form-control" name="notificationMessage" rows="2" placeholder="We added ..."></textarea>
+                </div>
+                <div class="col-12 form-check form-switch">
+                  <input class="form-check-input" type="checkbox" id="notifyAllToggle" name="notifyAll" checked />
+                  <label class="form-check-label" for="notifyAllToggle">Notify students instantly</label>
+                </div>
+                <div class="col-12 d-grid">
+                  <button type="submit" class="btn btn-outline-light">Assign to all students</button>
+                </div>
+                <div class="col-12">
+                  <small id="skillBroadcastResult" class="text-light-emphasis"></small>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4 dashboard-section">
+          <div class="col-12">
+            <div class="portal-card">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="h5 mb-0">Student Roster</h4>
+                <small class="text-light-emphasis">Use dropdowns to assign roadmaps or update next actions.</small>
+              </div>
+              <div class="table-responsive">
+                <table class="table table-dark table-striped align-middle">
+                  <thead>
+                    <tr>
+                      <th>ID</th>
+                      <th>Name</th>
+                      <th>Year</th>
+                      <th>Dept</th>
+                      <th>Skills</th>
+                      <th>Roadmap</th>
+                      <th>Next action</th>
+                      <th>Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="studentsTableBody">
+                    <tr>
+                      <td colspan="8" class="text-center text-light-emphasis">Login to load data.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js" crossorigin="anonymous"></script>
+    <script src="/js/coordinator.js" type="module"></script>
+  </body>
+</html>

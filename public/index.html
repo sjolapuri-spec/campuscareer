@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CareerCompass – Campus Placement Progress & Tracking</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body class="bg-dusk text-light">
+    <header class="glass-nav navbar navbar-expand-lg sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#hero">CareerCompass</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto gap-lg-3 text-center">
+            <li class="nav-item"><a class="nav-link" href="#journey">Journey</a></li>
+            <li class="nav-item"><a class="nav-link" href="#modules">Modules</a></li>
+            <li class="nav-item"><a class="nav-link" href="#analytics">Analytics</a></li>
+            <li class="nav-item"><a class="nav-link" href="#notifications">Alerts</a></li>
+          </ul>
+          <button id="darkModeToggle" class="btn btn-outline-light ms-lg-4 mt-3 mt-lg-0" type="button">
+            ☾ Dark Mode
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section id="hero" class="hero-gradient py-5">
+      <div class="container py-5">
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-6">
+            <p class="text-uppercase text-accent fw-semibold">Campus Placement Command Center</p>
+            <h1 class="display-4 fw-bold mb-3">
+             Smart coaching + instant analytics — every student, career-ready.            </h1>
+            <p class="lead text-light-emphasis">
+              CareerCompass tracks each student from first-year habits to final interview mastery with
+              living dashboards, alerts, and readiness scripts.
+            </p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a href="/student.html" class="btn btn-primary btn-lg px-4">Student Portal</a>
+              <a href="/coordinator.html" class="btn btn-outline-light btn-lg px-4">Coordinator Portal</a>
+            </div>
+            <div class="d-flex gap-4 mt-5 hero-metrics">
+              <div><span class="display-6 fw-bold">4</span><p>Yearly Journeys</p></div>
+              <div><span class="display-6 fw-bold">360°</span><p>Readiness Pulse</p></div>
+              <div><span class="display-6 fw-bold">Live</span><p>Alerts & KPIs</p></div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="radar-card p-4 rounded-4 shadow-lg">
+              <h5 class="text-uppercase text-accent mb-3">Realtime Insight Snapshot</h5>
+              <div class="row text-center g-3">
+                <div class="col-6">
+                  <div class="metric-tile">
+                    <p class="small text-light-emphasis mb-1">Average Readiness</p>
+                    <h3 id="heroAvgReadiness" class="fw-bold">--</h3>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="metric-tile">
+                    <p class="small text-light-emphasis mb-1">High Performers</p>
+                    <h3 id="heroHighPerformers" class="fw-bold">--</h3>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="metric-tile">
+                    <p class="small text-light-emphasis mb-1">At Risk</p>
+                    <h3 id="heroAtRisk" class="fw-bold">--</h3>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="metric-tile">
+                    <p class="small text-light-emphasis mb-1">Active Modules</p>
+                    <h3 id="heroModules" class="fw-bold">--</h3>
+                  </div>
+                </div>
+              </div>
+              <canvas id="radarCanvas" height="200" class="mt-4"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey" class="py-5">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Skill Journeys</p>
+          <h2>Four-year evolution roadmap</h2>
+          <p class="text-light-emphasis">
+            Placement readiness repository with curated actions, modules, and resources mapped to academic years.
+          </p>
+        </div>
+        <div id="readinessStages" class="row g-4"></div>
+      </div>
+    </section>
+
+    <section id="cta" class="py-5 bg-carbon">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Role-based portals</p>
+          <h2>Create momentum</h2>
+          <p class="text-light-emphasis">
+            Dedicated workspaces help students practice and coordinators orchestrate placements. Pick your cockpit.
+          </p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="glass-card h-100 p-4">
+              <h4>Student Portal</h4>
+              <p class="text-light-emphasis">
+                Track readiness, log learning streaks, update skills, and explore role-based roadmaps tailored to your goals.
+              </p>
+              <a class="btn btn-primary" href="/student.html">Go to Student Dashboard</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="glass-card h-100 p-4">
+              <h4>Coordinator Portal</h4>
+              <p class="text-light-emphasis">
+                Monitor cohorts, manage risks, and guide students with live analytics and action workflows.
+              </p>
+              <a class="btn btn-outline-light" href="/coordinator.html">Go to Coordinator Dashboard</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="modules" class="py-5 bg-carbon">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Module Repository</p>
+          <h2>Foundation to placement sprints</h2>
+        </div>
+        <div id="modulesGrid" class="row g-4">
+          <div class="col-12 text-center">
+            <div class="spinner-border text-light" role="status"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="analytics" class="py-5">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Insights</p>
+          <h2>Analytics & trends</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="glass-card p-4" id="analyticsTotals"></div>
+          </div>
+          <div class="col-lg-8">
+            <div class="glass-card p-4">
+              <h5>Readiness Trend</h5>
+              <div id="readinessTrend" class="row g-3"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="notifications" class="py-5 bg-carbon">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Notifications & Alerts</p>
+          <h2>Stay in sync</h2>
+        </div>
+        <div class="row g-4" id="notificationsList"></div>
+      </div>
+    </section>
+
+    <footer class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <h4>CareerCompass</h4>
+            <p class="text-light-emphasis">
+              Student-centric placement readiness system blending analytics, alerts, and skills progression.
+            </p>
+            <!-- <div class="d-flex gap-3">
+              <a href="#" class="btn btn-outline-light btn-sm">Product Deck</a>
+              <a href="#" class="btn btn-outline-light btn-sm">Schedule Demo</a>
+            </div> -->
+          </div>
+          <div class="col-lg-6">
+            <div class="row">
+              <!-- <div class="col-sm-6">
+                <h6>APIs</h6>
+                <ul class="list-unstyled text-light-emphasis">
+                  <li>/api/students</li>
+                  <li>/api/dashboards</li>
+                  <li>/api/readiness</li>
+                  <li>/api/analytics</li>
+                </ul>
+              </div> -->
+              <div class="col-sm-6">
+                <h6>Contact</h6>
+                <p class="text-light-emphasis">
+                  placements@careercompass.com<br />+91 98xxxxxxxx
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <hr class="border-secondary my-4" />
+        <div class="d-flex flex-wrap justify-content-between text-light-emphasis">
+          <span>© <span id="year"></span> CareerCompass</span>
+          <!-- <small>Built with Node.js, Express, JSON datastore, and Bootstrap 5</small> -->
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js" crossorigin="anonymous"></script>
+    <script src="/js/main.js" type="module"></script>
+  </body>
+</html>

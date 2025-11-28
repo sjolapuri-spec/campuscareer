@@ -1,0 +1,70 @@
+[
+  {
+    "id": "stage-foundation",
+    "stage": "foundation",
+    "label": "Explore & Build Habits (Year 1)",
+    "description": "Focus on curiosity, learning agility, and baseline digital skillsets.",
+    "pillars": ["Mindset", "Digital Literacy", "Campus Navigation"],
+    "recommendedModules": ["yr1-foundation-1", "yr1-soft-1"],
+    "recommendedActions": [
+      "Join two campus communities",
+      "Log weekly reflections",
+      "Complete digital fluency checklist"
+    ],
+    "resources": [
+      { "type": "guide", "label": "Learning Playbook", "link": "resources/yr1-playbook.pdf" }
+    ],
+    "scoreWeight": 0.25
+  },
+  {
+    "id": "stage-aptitude",
+    "stage": "aptitude",
+    "label": "Strengthen Aptitude & Core Academics (Year 2)",
+    "description": "Blend quantitative practice with academic consistency.",
+    "pillars": ["Quant", "Logical", "Academics"],
+    "recommendedModules": ["yr2-aptitude-1"],
+    "recommendedActions": [
+      "Attempt 3 aptitude sets/week",
+      "Track CGPA goals",
+      "Shadow coordinator for drives"
+    ],
+    "resources": [
+      { "type": "kit", "label": "Aptitude Booster Kit", "link": "resources/aptitude-kit.zip" }
+    ],
+    "scoreWeight": 0.5
+  },
+  {
+    "id": "stage-technical",
+    "stage": "technical",
+    "label": "Projects & Technical Depth (Year 3)",
+    "description": "Dive into system design, domain projects, and hackathons.",
+    "pillars": ["Projects", "Internships", "Communities"],
+    "recommendedModules": ["yr3-technical-1"],
+    "recommendedActions": [
+      "Ship a portfolio project",
+      "Join alumni code reviews",
+      "Lead a peer lab"
+    ],
+    "resources": [
+      { "type": "template", "label": "Project Blueprint", "link": "resources/project-blueprint.docx" }
+    ],
+    "scoreWeight": 0.75
+  },
+  {
+    "id": "stage-readiness",
+    "stage": "readiness",
+    "label": "Placement Readiness & Transition (Year 4)",
+    "description": "Mock interviews, offer prep, and final mile readiness.",
+    "pillars": ["Interview", "Resume", "Offer"],
+    "recommendedModules": ["yr4-readiness-1", "yr4-placement-1"],
+    "recommendedActions": [
+      "Complete 4 mock interviews",
+      "Run resume storytelling workshop",
+      "Plan salary negotiation scenarios"
+    ],
+    "resources": [
+      { "type": "playlist", "label": "Interview Drills", "link": "resources/interview-drills.mp4" }
+    ],
+    "scoreWeight": 0.9
+  }
+]

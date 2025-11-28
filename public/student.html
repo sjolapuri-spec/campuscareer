@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CareerCompass – Student Portal</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link rel="stylesheet" href="/css/portal.css" />
+</head>
+
+<body>
+  <div class="toast-container position-fixed top-0 end-0 p-3" id="toastContainer"></div>
+  <header class="py-3">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a href="/" class="text-decoration-none text-light fw-semibold">← Back to CareerCompass</a>
+      <div class="d-flex align-items-center gap-3">
+        <span id="loginStatus" class="status-badge text-light">Not authenticated</span>
+        <button id="studentLogout" class="btn btn-sm btn-outline-light d-none">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container py-4">
+    <section id="loginSection" class="portal-card mb-4">
+      <h2 class="h4 mb-3">Student Login</h2>
+      <p class="text-light-emphasis">Use your Username + USN to unlock your personalized cockpit.</p>
+      <form id="studentLoginForm" class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label">Username</label>
+          <input name="username" class="form-control" placeholder="Enter Username" required />
+          <div class="form-text">Sample: Vishal, Sankalp, Sanju, Shri</div>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">USN</label>
+          <input name="usn" class="form-control" placeholder="Enter USN" required />
+          <div class="form-text">Sample: 2BL24ISO60, 2BL24ISO43, 2BL24ISO42, 2BL24ISO46</div>
+        </div>
+        <br>
+        <div class="col-md-4 d-flex align-items-center">
+          <button type="submit" class="btn btn-primary w-100">Login</button>
+        </div>
+      </form>
+      <hr class="border-secondary my-4" />
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <h3 class="h5">New Student Registration</h3>
+          <p class="text-light-emphasis">Register using campus credentials to start tracking readiness.</p>
+          <form id="studentRegisterForm" class="row g-3">
+            <div class="col-md-4">
+              <label class="form-label">Username</label>
+              <input name="username" class="form-control" placeholder="Enter Username" required />
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">USN</label>
+              <input name="usn" class="form-control" placeholder="Enter USN" required />
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">Email</label>
+              <input name="email" type="email" class="form-control" placeholder="Enter E-Mail" required />
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Full name</label>
+              <input name="name" class="form-control" placeholder="Enter Full Name" required />
+            </div>
+            <div class="col-md-3">
+              <label class="form-label">Year</label>
+              <select name="year" class="form-select" required>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+              </select>
+            </div>
+            <div class="col-md-3">
+              <label class="form-label">Department</label>
+              <select name="department" class="form-select" required>
+                <option value="Computer Science and Engineering">Computer Science and Engineering</option>
+                <option value="Information Technology">Information Technology</option>
+                <option value="Software Engineering">Software Engineering</option>
+                <option value="Computer Engineering">Computer Engineering</option>
+                <option value="Artificial Intelligence & Machine Learning">Artificial Intelligence & Machine Learning
+                </option>
+                <option value="Data Science">Data Science</option>
+                <option value="Cybersecurity">Cybersecurity</option>
+                <option value="Cloud Computing">Cloud Computing</option>
+                <option value="Internet of Things (IoT)">Internet of Things (IoT)</option>
+                <option value="Blockchain Technology">Blockchain Technology</option>
+              </select>
+
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">CGPA (optional)</label>
+              <input name="cgpa" class="form-control" type="number" step="0.1" min="0" max="10" />
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">Current backlogs</label>
+              <input name="backlogs" class="form-control" type="number" min="0" step="1" placeholder="0" />
+              <div class="form-text">Leave blank if none.</div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Target Role</label>
+              <input name="targetRole" class="form-control" placeholder="e.g. SDE / Analyst" />
+            </div>
+            <div class="col-12 d-grid">
+              <button type="submit" class="btn btn-outline-light">Register & Launch Dashboard</button>
+            </div>
+          </form>
+        </div>
+        <div class="col-lg-4">
+          <div class="alert alert-info h-100">
+            <strong>Tips</strong>
+            <ul class="mb-0">
+              <li>Usernames are case-insensitive.</li>
+              <li>USN must match your campus code (e.g., 2BL24ISO60).</li>
+              <li>Registration logs you in automatically.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="dashboardSection" class="d-none">
+      <div class="row g-4">
+        <div class="col-xl-4">
+          <div class="portal-card h-100" id="studentProfile"></div>
+        </div>
+        <div class="col-xl-8">
+          <div class="portal-card h-100" id="studentReadiness"></div>
+        </div>
+      </div>
+
+      <div class="row g-4 dashboard-section">
+        <div class="col-12">
+          <div class="portal-card h-20">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h4 class="h5 mb-0">Progress Snapshot</h4>
+              <small class="text-light-emphasis">Completion mix across modules</small>
+            </div>
+            <div id="studentProgressEmptyState" class="text-light-emphasis d-none">Log module updates to visualize
+              progress.</div>
+            <canvas id="studentProgressChart" height="160"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4 dashboard-section">
+        <div class="col-lg-6">
+          <div class="portal-card h-100">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h4 class="h5 mb-0">Module Progress</h4>
+              <small class="text-light-emphasis">Update completion status</small>
+            </div>
+            <div id="moduleProgressList" class="mb-3 text-light-emphasis">Modules not loaded yet.</div>
+            <form id="moduleProgressForm" class="row g-3">
+              <div class="col-md-7">
+                <label class="form-label">Module</label>
+                <select class="form-select" id="moduleSelect" name="moduleId" required>
+                  <option value="">Select module</option>
+                </select>
+              </div>
+              <div class="col-md-5">
+                <label class="form-label">Status</label>
+                <select class="form-select" id="moduleStatusSelect" name="status" required>
+                  <option value="in-progress">In-progress</option>
+                  <option value="completed">Completed</option>
+                  <option value="pending">Pending</option>
+                </select>
+              </div>
+              <div class="col-12 d-grid">
+                <button class="btn btn-outline-light" type="submit">Save Status</button>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="portal-card h-100">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h4 class="h5 mb-0">Skills Inventory</h4>
+              <span id="skillsCount" class="badge text-bg-secondary">0</span>
+            </div>
+            <div class="mb-3">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <small class="text-light-emphasis">Overall proficiency</small>
+                <small id="skillProgressLabel" class="text-light-emphasis">—</small>
+              </div>
+              <div class="progress" role="progressbar">
+                <div id="skillProgressBar" class="progress-bar" style="width: 0%"></div>
+              </div>
+            </div>
+            <div id="skillList" class="mb-3 text-light-emphasis">No skills yet.</div>
+            <form id="addSkillForm" class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Skill</label>
+                <input class="form-control" name="name" placeholder="Python" required />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Level</label>
+                <select class="form-select" name="level" required>
+                  <option value="Beginner">Beginner</option>
+                  <option value="Intermediate">Intermediate</option>
+                  <option value="Advanced">Advanced</option>
+                </select>
+              </div>
+              <div class="col-12 d-flex gap-2 flex-wrap">
+                <button id="saveSkillBtn" class="btn btn-outline-light flex-grow-1" type="submit">Add Skill</button>
+                <button id="cancelSkillEditBtn" class="btn btn-outline-secondary d-none" type="button">Cancel
+                  edit</button>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="portal-card h-100">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h4 class="h5 mb-0">Notifications</h4>
+              <span id="notificationCount" class="badge text-bg-secondary">0</span>
+            </div>
+            <div id="notificationsList" class="small text-light-emphasis">No notifications yet.</div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="portal-card h-100">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h4 class="h5 mb-0">Learning Log</h4>
+              <span id="logCount" class="badge text-bg-secondary">0 entries</span>
+            </div>
+            <form id="learningLogForm" class="row g-3 mb-3">
+              <div class="col-md-6">
+                <label class="form-label">Topic learned</label>
+                <input name="topic" class="form-control" placeholder="Mock Interview" required />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Summary</label>
+                <input name="description" class="form-control" placeholder="Practiced HR responses" />
+              </div>
+              <div class="col-12 d-grid">
+                <button class="btn btn-outline-light" type="submit">Save Learning</button>
+              </div>
+            </form>
+            <div id="learningLog"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4 dashboard-section">
+        <div class="col-lg-6">
+          <div class="portal-card h-100">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h4 class="h5 mb-0">Role-based Roadmap</h4>
+              <select id="roadmapSelector" class="form-select form-select-sm" style="max-width: 220px"></select>
+            </div>
+            <div id="roadmapSummary" class="text-light-emphasis">Pick a roadmap to view guidance.</div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="portal-card h-100" id="nextActions"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js" crossorigin="anonymous"></script>
+  <script src="/js/student.js" type="module"></script>
+</body>
+
+</html>

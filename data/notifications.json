@@ -1,0 +1,51 @@
+[
+  {
+    "id": "b97599ed-93ea-47fb-81a9-2c268e8bc378",
+    "title": "AI course",
+    "message": "New AI Course Added",
+    "audience": "students",
+    "targets": [],
+    "category": "skills",
+    "severity": "info",
+    "actionUrl": null,
+    "createdAt": "2025-11-28T19:58:09.142Z"
+  },
+  {
+    "id": "note-001",
+    "audience": "student",
+    "targets": [
+      "stu-001",
+      "stu-003"
+    ],
+    "title": "Mock Interview Slots Open",
+    "message": "Book your mock interview slots for December week 1.",
+    "category": "placement",
+    "severity": "info",
+    "createdAt": "2025-11-25T09:00:00Z",
+    "actionUrl": "https://careercompass/univ/mock-interviews"
+  },
+  {
+    "id": "note-002",
+    "audience": "coordinator",
+    "targets": [
+      "placements@univ.edu"
+    ],
+    "title": "Aptitude module lag",
+    "message": "15 students are pending in Quant & Logical Booster.",
+    "category": "alert",
+    "severity": "warning",
+    "createdAt": "2025-11-24T14:30:00Z",
+    "actionUrl": null
+  },
+  {
+    "id": "note-003",
+    "audience": "all",
+    "targets": [],
+    "title": "Resume Studio Webinar",
+    "message": "Join alumni for a resume storytelling webinar this Friday.",
+    "category": "event",
+    "severity": "info",
+    "createdAt": "2025-11-22T10:15:00Z",
+    "actionUrl": "https://careercompass/univ/events/resume-webinar"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "yr1-foundation-1",
+    "year": 1,
+    "category": "foundation",
+    "title": "Digital Fluency & Campus Orientation",
+    "description": "Familiarize first-year students with digital tools, college resources, and industry trends.",
+    "focusAreas": ["Productivity Suites", "Career Paths", "Learning Mindset"],
+    "outcomes": ["Understands campus support", "Sets learning goals"],
+    "resources": ["orientation-kit.pdf", "career-map-template.docx"],
+    "durationWeeks": 4
+  },
+  {
+    "id": "yr1-soft-1",
+    "year": 1,
+    "category": "soft",
+    "title": "Communication Sprint",
+    "description": "Interactive module to build confidence, presentation basics, and storytelling.",
+    "focusAreas": ["Public Speaking", "Listening", "Peer Feedback"],
+    "outcomes": ["Delivers short presentations", "Builds listening routine"],
+    "resources": ["icebreakers.md", "feedback-checklist.pdf"],
+    "durationWeeks": 3
+  },
+  {
+    "id": "yr2-aptitude-1",
+    "year": 2,
+    "category": "aptitude",
+    "title": "Quant & Logical Booster",
+    "description": "Gamified aptitude practice with weekly leaderboards.",
+    "focusAreas": ["Quant", "Logical", "Puzzle Clubs"],
+    "outcomes": ["Improved speed", "Data interpretation"],
+    "resources": ["aptitude-kit.zip"],
+    "durationWeeks": 6
+  },
+  {
+    "id": "yr3-technical-1",
+    "year": 3,
+    "category": "technical",
+    "title": "Systems & Product Labs",
+    "description": "Hands-on labs spanning systems design, SDLC, and domain electives.",
+    "focusAreas": ["System Design", "SDLC", "Domain Projects"],
+    "outcomes": ["Deploys mini projects", "Understands design tradeoffs"],
+    "resources": ["design-lab-guide.pdf", "sample-briefs.docx"],
+    "durationWeeks": 8
+  },
+  {
+    "id": "yr4-readiness-1",
+    "year": 4,
+    "category": "readiness",
+    "title": "360° Placement Playbook",
+    "description": "Mock interviews, resume studios, HR simulations, and negotiation labs.",
+    "focusAreas": ["Mock Interviews", "Offer Negotiation", "HR Readiness"],
+    "outcomes": ["Portfolio ready", "Interview confident"],
+    "resources": ["mock-guide.pdf", "hr-bank.json"],
+    "durationWeeks": 5
+  },
+  {
+    "id": "yr4-placement-1",
+    "year": 4,
+    "category": "placement",
+    "title": "Company Specific Sprint",
+    "description": "Company cohorts, alumni hours, and coding drills mapped to recruiters.",
+    "focusAreas": ["Alumni Hours", "Domain Sprints", "Coding Interviews"],
+    "outcomes": ["Company shortlist", "Final interview prep"],
+    "resources": ["company-sheets.xlsx", "coding-scrimmage.md"],
+    "durationWeeks": 4
+  }
+]

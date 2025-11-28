@@ -1,0 +1,149 @@
+[
+  {
+    "id": "role-sde",
+    "title": "Software Development Engineer",
+    "description": "Full-stack readiness with DS/Algo focus, code reviews, and system design confidence.",
+    "targetYears": [
+      3,
+      4
+    ],
+    "coreSkills": [
+      "Data Structures",
+      "System Design",
+      "Full Stack"
+    ],
+    "recommendedModules": [
+      "yr3-technical-1",
+      "yr4-readiness-1",
+      "yr4-placement-1"
+    ],
+    "milestones": [
+      "Crack 200+ DS/Algo problems",
+      "Ship full-stack capstone",
+      "Complete mock interviews"
+    ],
+    "resources": [
+      {
+        "type": "playlist",
+        "label": "System Design Deep Dive",
+        "link": "resources/system-design.mp4"
+      },
+      {
+        "type": "doc",
+        "label": "DSA Sprint Plan",
+        "link": "resources/dsa-plan.pdf"
+      }
+    ]
+  },
+  {
+    "id": "role-product",
+    "title": "Product / Business Analyst",
+    "description": "Blend analytical storytelling with product thinking, dashboards, and stakeholder orchestration.",
+    "targetYears": [
+      2,
+      3,
+      4
+    ],
+    "coreSkills": [
+      "SQL",
+      "Product Sense",
+      "Storytelling"
+    ],
+    "recommendedModules": [
+      "yr2-aptitude-1",
+      "yr3-technical-1"
+    ],
+    "milestones": [
+      "Ship analytics case study",
+      "Shadow coordinator for drive",
+      "Run stakeholder presentation"
+    ],
+    "resources": [
+      {
+        "type": "template",
+        "label": "Product Case Template",
+        "link": "resources/product-case.docx"
+      }
+    ]
+  },
+  {
+    "id": "role-cyber",
+    "title": "Cybersecurity Specialist",
+    "description": "Security-first track with labs, bug bounties, and incident readiness.",
+    "targetYears": [
+      3,
+      4
+    ],
+    "coreSkills": [
+      "AppSec",
+      "Cloud Security",
+      "Threat Modeling"
+    ],
+    "recommendedModules": [
+      "yr3-technical-1",
+      "yr4-readiness-1"
+    ],
+    "milestones": [
+      "Earn security certification",
+      "Lead capture-the-flag team",
+      "Publish incident report"
+    ],
+    "resources": [
+      {
+        "type": "guide",
+        "label": "Security Lab Manual",
+        "link": "resources/security-lab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "role-data",
+    "title": "Data & AI Engineer",
+    "description": "Data pipelines, ML experiments, and visualization craftsmanship.",
+    "targetYears": [
+      2,
+      3,
+      4
+    ],
+    "coreSkills": [
+      "Python",
+      "SQL",
+      "ML"
+    ],
+    "recommendedModules": [
+      "yr2-aptitude-1",
+      "yr3-technical-1"
+    ],
+    "milestones": [
+      "Complete analytics sprint",
+      "Deploy ML mini project",
+      "Host data storytelling meetup"
+    ],
+    "resources": [
+      {
+        "type": "sheet",
+        "label": "ML Sprint Checklist",
+        "link": "resources/ml-sprint.xlsx"
+      }
+    ]
+  },
+  {
+    "id": "role-web-development",
+    "title": "Web Development",
+    "description": "Web Development training",
+    "targetYears": [
+      1,
+      2
+    ],
+    "coreSkills": [
+      "Learn html",
+      "css",
+      "js"
+    ],
+    "recommendedModules": [],
+    "milestones": [
+      "Finish HTML"
+    ],
+    "resources": []
+  }
+]
